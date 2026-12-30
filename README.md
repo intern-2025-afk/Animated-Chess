@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chess-online-rooms.ccrk007.workers.dev">Live Site</a>
+  <a href="https://chess.ccrk007.workers.dev">Live Site</a>
 </p>
 
 <p align="center">
@@ -161,7 +161,7 @@ Playwright (`devDependencies` only, never bundled in production) is installed fo
 
 ## Deployment & Rollback
 
-The static web application and online room Durable Objects deploy together as one Cloudflare Worker (`chess-online-rooms`) on the Workers Free Plan.
+The static web application and online room Durable Objects deploy together as one Cloudflare Worker (`chess`) on the Workers Free Plan.
 
 ```bash
 npx wrangler login
