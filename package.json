@@ -1,0 +1,45 @@
+{
+  "name": "chess-web-app",
+  "description": "Browser chess web app with animated captures, local Stockfish bots, pass-and-play, and Cloudflare Durable Object rooms.",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "wrangler dev --local --port 8787",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "node --test --experimental-strip-types tests/*.test.ts",
+    "preview": "vite preview",
+    "deploy:dry-run": "npm run build && wrangler deploy --dry-run",
+    "generate:sheets": "node scripts/generate-sprite-sheets.mjs",
+    "generate:sounds": "node scripts/generate-sounds.mjs"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "howler": "2.2.4",
+    "pixi.js": "8.24.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "stockfish.js": "10.0.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20260702.1",
+    "@eslint/js": "10.0.1",
+    "@types/howler": "2.2.13",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.8",
+    "globals": "17.15.1",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.79.0",
+    "vite": "8.4.6",
+    "wrangler": "4.100.0"
+  }
+}

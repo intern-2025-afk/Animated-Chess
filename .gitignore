@@ -1,0 +1,41 @@
+# Build & dependencies
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Local & environment files
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.local
+
+# Logs & OS / editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.tsbuildinfo
+
+# Archives & temporary artifacts
+*.zip
+tmp/
+temp/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playtest-out/
+
+# Agent workspace files (local only)
+.agents/
+skills-lock.json
+
+# Cloudflare Wrangler local state & generated types
+.wrangler/
+worker-configuration.d.ts
+
