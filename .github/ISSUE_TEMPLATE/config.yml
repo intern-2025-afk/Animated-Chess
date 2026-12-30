@@ -1,6 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Report a security vulnerability
-    url: https://github.com/intern-2025-afk/Animated-Chess/security/advisories/new
-    about: Please report security issues privately using GitHub Security Advisories instead of opening a public issue.
-
